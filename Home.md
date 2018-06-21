@@ -1,1 +1,25 @@
-This wiki will provide all Summer Camp instructors with the material they will need to teach their summer camp.
+# AIE Summer Camp Agenda
+
+***
+## Day 1
+### Introductions
+### Intro to Unity
+### Roll-A-Ball
+### Import Standard Assets
+## Day 2
+### Review
+### Showcase what students completed on Day 1
+### Expanding Roll-A-Ball (Lafayette)
+## Day 3
+### Review
+### 2D Game Kit overview
+### Begin 2D Game Kit
+## Day 4
+### Work on 2D Game Kit
+### Pizza Party (New Orleans)
+### Play with Unity (New Orleans)
+## Day 5 (Lafayette)
+### Work on 2D Game Kit
+### Pizza Party
+### Play with Unity
+### Distribute Certificates
