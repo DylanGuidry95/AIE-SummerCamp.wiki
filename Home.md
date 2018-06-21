@@ -9,11 +9,13 @@
 ## Day 2
 ### Review
 ### Showcase what students completed on Day 1
+### 2D Game Kit overview (New Orleans)
+### Begin 2D Game Kit (New Orleans)
 ### Expanding Roll-A-Ball (Lafayette)
 ## Day 3
 ### Review
-### 2D Game Kit overview
-### Begin 2D Game Kit
+### 2D Game Kit overview (Lafayette)
+### Begin 2D Game Kit (Lafayette)
 ## Day 4
 ### Work on 2D Game Kit
 ### Pizza Party (New Orleans)
