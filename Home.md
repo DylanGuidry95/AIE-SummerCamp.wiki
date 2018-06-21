@@ -18,6 +18,7 @@
 ### Work on 2D Game Kit
 ### Pizza Party (New Orleans)
 ### Play with Unity (New Orleans)
+### Distribute Certificates (New Orleans)
 ## Day 5 (Lafayette)
 ### Work on 2D Game Kit
 ### Pizza Party
