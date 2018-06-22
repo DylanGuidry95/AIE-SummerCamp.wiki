@@ -25,7 +25,6 @@ Headphones (For students who choose to watch the videos instead)
 **8. Using the new materials change the color of the plane red and the cubes blue by dragging the materials on to them in the scene view.**  
 **9. Create a new sphere and place it in the middle of the plane and set it's Y position to 0.5.**  
 **10. Create a new script name PlayerMovement.cs. This script will be responsible for moving our player around our playspace**  
-
 ```C#
 
 public class PlayerMovement : MonoBehaviour
@@ -93,7 +92,7 @@ void Update ()
 ```  
 
 **16. Attach the RotateBehaviour script to the Pick-up object. Modify the sliders for the values of the rotate variables and give some value for the speed variable. Press play and you should see the Pick-up object begin to rotate.**  
-**17. Create a new script named PickupBehaviour. This script will turn off the object it is attached to win the player comes in contact with it. Create another script called ScoreKeeper. This script will keep track of how many Pick-up objects the player has picked up.**
+**17. Create a new script named PickupBehaviour. This script will turn off the object it is attached to win the player comes in contact with it. Create another script called ScoreKeeper. This script will keep track of how many Pick-up objects the player has picked up.**  
 
 ```C#
 
@@ -144,3 +143,46 @@ private void OnTriggerEnter(Collider other)
 }
 
 ```  
+
+**18. Attach the PickupBehaviour script to the Pick-up object. In the Box Collider component attached to the Pick-up object check the box next to the variable IsTrigger.**  
+**19. Attach the ScoreKeeper script to the Sphere object. Press play and move your Sphere over the Pick-up and it should get destroyed. The console should also display you win.**  
+**20.Create a new UI text element and name it score. Place it in the top right corner of the canvas. Assign the text value to be "Score: ". Set the value of the Best Fit variable to be true. Create another UI text element that is parented to the canvas in the scene and name it GameOver. Set it's text to "Victory!" and set Best Fit to true. Set the GameOver active state to false.**  
+**21. Modify the ScoreKeeper script to allow the game to display the player's score and let the player know when they have won.**  
+
+```C#
+
+public class ScoreKeeper : MonoBehaviour
+{
+//Current score
+public int Score;
+//Score needed in order to win
+public int VictoryScore;
+public Text ScoreVisual;
+public Text VictoryDisplay;
+
+void Start()
+{
+    //Sets the value of VictoryScore to the number of objects with the 
+    //PickupBehaviour component attached to them.
+    VictoryScore = FindObjectsOfType<PickupBehaviour>().Length;
+}
+
+void Update()
+{
+    //Will update the text information of UI score element to display the
+    //player's current score.
+    ScoreVisual.text = "Score: " + Score;
+    //If Score is greater than or equal to VictoryScore the player wins.
+    if (Score >= VictoryScore)
+    {
+        VictoryDisplay.gameObject.SetActive(true);
+    }
+}
+}
+
+```
+
+**22. In the ScoreKeeper component attached to the Sphere object and assign the value of ScoreVisual the Score object. Assign the value of VictoryDisplay the GameOver object. Run the game and once you collect all the Pick-up objects the Victory text should display.**  
+**23. Set the camera's position to (0,20,0) and set it's X rotation to 90**  
+**24. Duplicate the Pick-up object and place the duplicates around play space.**  
+**25. Build the application to an execuatable. Run execuatable from save location.**  
