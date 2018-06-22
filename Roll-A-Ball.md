@@ -1,10 +1,7 @@
 # Roll-A-Ball
 
-***
-
 ## Overview
 
-[Roll-A-Ball](https://unity3d.com/learn/tutorials/s/roll-ball-tutorial)
 This tutorial will cover the basics of using the Unity3D Engine to create a simple game. The game will have the user move a ball around a play area and collect pick-up items. Once all the pick-up items have been collected the game will let the user know they have won.
 
 ## Requirements
