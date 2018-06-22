@@ -60,7 +60,6 @@ void Update ()
 ```  
 
 **11. Attach a Rigidbody component and the PlayerMovement script to the sphere.**  
-
 **12. Set some value other than 0 in the input box for the value of Speed. Give your project a run and use the WASD keys to move the sphere around.**  
 **14. Create a new cube in the scene and name it Pick-up. Then create a new yellow material and attach it to the new Pick-up object.**  
 **15. Create a new script called RotateBehaviour. This script will allow us to rotate the object it is attached to while the game is running.**  
