@@ -10,7 +10,7 @@
 ## Day 2
 
      - Review
-     - Showcase studetn's work from Day 1
+     - Showcase student's work from Day 1
      - 2D Game Kit overview (New Orleans)
      - Begin 2D Game Kit (New Orleans)
      - Expanding Roll-A-Ball (Lafayette)
