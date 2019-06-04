@@ -2,36 +2,34 @@
 
 ## Day 1
 
-     - Introductions
-     - Intro to Unity
+     - Ice Breaker
+     - Introduction to Unity
+     - Introduction Visual Studio 
+     - Introduction to Programming
+       - Variables
+       - Conditionals
+       - Functions
+       - Loops
      - Roll-A-Ball
-     - Import Standard Assets
 
 ## Day 2
 
-     - Review
-     - Showcase student's work from Day 1
-     - 2D Game Kit overview (New Orleans)
-     - Begin 2D Game Kit (New Orleans)
-     - Expanding Roll-A-Ball (Lafayette)
+     - Expanding Roll-A-Ball
+       - Jumping
+       - Kill Volumes
+       - New Level
+     - Pro builder
 
 ## Day 3
 
-     - Review
-     - 2D Game Kit overview (Lafayette)
-     - Begin 2D Game Kit (Lafayette)
-     - Work on 2D Game Kit
+     - Expanding Roll-A-Ball
+       - UI
+       - Enemies
+       - Level Transitions
+     - UI
+     - Nav Mesh 
+     - Scene Loading
 
 ## Day 4
 
-     - Work on 2D Game Kit
-     - Pizza Party (New Orleans)
-     - Play with Unity (New Orleans)
-     - Distribute Certificates (New Orleans)
-
-## Day 5 (Lafayette)
-
-     - Work on 2D Game Kit
-     - Pizza Party
-     - Play with Unity
-     - Distribute Certificates
+     - Unity Freeplay
